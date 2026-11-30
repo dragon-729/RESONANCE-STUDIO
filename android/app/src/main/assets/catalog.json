@@ -1,0 +1,1485 @@
+{
+ "version": 1,
+ "categories": [
+  {
+   "id": "deep_sleep",
+   "title": "Deep Sleep",
+   "sort": 1
+  },
+  {
+   "id": "meditation",
+   "title": "Meditation",
+   "sort": 2
+  },
+  {
+   "id": "focus",
+   "title": "Focus",
+   "sort": 3
+  },
+  {
+   "id": "relaxation",
+   "title": "Relaxation",
+   "sort": 4
+  },
+  {
+   "id": "nature",
+   "title": "Nature",
+   "sort": 5,
+   "kind": "soundscape"
+  },
+  {
+   "id": "water",
+   "title": "Water",
+   "sort": 6,
+   "kind": "soundscape"
+  },
+  {
+   "id": "ambient",
+   "title": "Ambient",
+   "sort": 7,
+   "kind": "soundscape"
+  }
+ ],
+ "tracks": [
+  {
+   "id": "celestial-drift",
+   "title": "Celestial Drift",
+   "category": "deep_sleep",
+   "description": "Slow delta experience with a wide, floating pad for winding down.",
+   "band": "delta",
+   "durationSec": 3600,
+   "premium": false,
+   "art": [
+    "#1A1446",
+    "#6A4BD8"
+   ],
+   "recipe": {
+    "mode": "binaural",
+    "carrier": 150,
+    "beat": 2.0,
+    "toneGain": 0.3,
+    "pad": {
+     "root": 73.4,
+     "chord": [
+      1,
+      1.333,
+      1.5,
+      2
+     ],
+     "gain": 0.3,
+     "lfo": 0.04
+    },
+    "noise": {
+     "color": "brown",
+     "gain": 0.1,
+     "cutoff": 500
+    },
+    "scapes": [],
+    "bells": 0.0
+   }
+  },
+  {
+   "id": "midnight-lullaby",
+   "title": "Midnight Lullaby",
+   "category": "deep_sleep",
+   "description": "Soft pad and gentle low rain for a quiet bedtime routine.",
+   "band": "delta",
+   "durationSec": 3600,
+   "premium": false,
+   "art": [
+    "#0F1B3D",
+    "#647CFF"
+   ],
+   "recipe": {
+    "mode": "binaural",
+    "carrier": 160,
+    "beat": 2.5,
+    "toneGain": 0.3,
+    "pad": {
+     "root": 87.3,
+     "chord": [
+      1,
+      1.25,
+      1.5,
+      2
+     ],
+     "gain": 0.26,
+     "lfo": 0.04
+    },
+    "noise": {
+     "color": "pink",
+     "gain": 0.08,
+     "cutoff": 700
+    },
+    "scapes": [
+     {
+      "id": "rain",
+      "gain": 0.25
+     }
+    ],
+    "bells": 0.0
+   }
+  },
+  {
+   "id": "deep-space",
+   "title": "Deep Space",
+   "category": "deep_sleep",
+   "description": "A vast, slowly moving drone with a deep delta beat.",
+   "band": "delta",
+   "durationSec": 5400,
+   "premium": true,
+   "art": [
+    "#05060D",
+    "#8655E8"
+   ],
+   "recipe": {
+    "mode": "binaural",
+    "carrier": 140,
+    "beat": 1.5,
+    "toneGain": 0.3,
+    "pad": {
+     "root": 55.0,
+     "chord": [
+      1,
+      2,
+      3
+     ],
+     "gain": 0.34,
+     "lfo": 0.04
+    },
+    "noise": {
+     "color": "brown",
+     "gain": 0.12,
+     "cutoff": 400
+    },
+    "scapes": [
+     {
+      "id": "space",
+      "gain": 0.3
+     }
+    ],
+    "bells": 0.0
+   }
+  },
+  {
+   "id": "restorative-night",
+   "title": "Restorative Night",
+   "category": "deep_sleep",
+   "description": "Warm low harmonics and night crickets in the distance.",
+   "band": "delta",
+   "durationSec": 5400,
+   "premium": true,
+   "art": [
+    "#101936",
+    "#E9A93F"
+   ],
+   "recipe": {
+    "mode": "binaural",
+    "carrier": 155,
+    "beat": 2.0,
+    "toneGain": 0.3,
+    "pad": {
+     "root": 82.4,
+     "chord": [
+      1,
+      1.2,
+      1.5,
+      2
+     ],
+     "gain": 0.26,
+     "lfo": 0.04
+    },
+    "noise": {
+     "color": "brown",
+     "gain": 0.08,
+     "cutoff": 600
+    },
+    "scapes": [
+     {
+      "id": "crickets",
+      "gain": 0.18
+     }
+    ],
+    "bells": 0.0
+   }
+  },
+  {
+   "id": "deep-sleep-restoration",
+   "title": "Deep Sleep Restoration",
+   "category": "deep_sleep",
+   "description": "Extended delta session with slowly shifting ambience.",
+   "band": "delta",
+   "durationSec": 7200,
+   "premium": true,
+   "art": [
+    "#0B0F1E",
+    "#7B5CE6"
+   ],
+   "recipe": {
+    "mode": "binaural",
+    "carrier": 130,
+    "beat": 1.2,
+    "toneGain": 0.3,
+    "pad": {
+     "root": 65.4,
+     "chord": [
+      1,
+      1.333,
+      1.5,
+      2
+     ],
+     "gain": 0.3,
+     "lfo": 0.04
+    },
+    "noise": {
+     "color": "brown",
+     "gain": 0.1,
+     "cutoff": 450
+    },
+    "scapes": [
+     {
+      "id": "wind",
+      "gain": 0.12
+     }
+    ],
+    "bells": 0.0
+   }
+  },
+  {
+   "id": "delta-sedation",
+   "title": "Delta Sedation",
+   "category": "deep_sleep",
+   "description": "Very low beat frequency with a soft, dark pad.",
+   "band": "delta",
+   "durationSec": 5400,
+   "premium": true,
+   "art": [
+    "#0A0A14",
+    "#4C3AA8"
+   ],
+   "recipe": {
+    "mode": "binaural",
+    "carrier": 120,
+    "beat": 1.0,
+    "toneGain": 0.3,
+    "pad": {
+     "root": 61.7,
+     "chord": [
+      1,
+      2,
+      3
+     ],
+     "gain": 0.32,
+     "lfo": 0.04
+    },
+    "noise": {
+     "color": "brown",
+     "gain": 0.12,
+     "cutoff": 380
+    },
+    "scapes": [],
+    "bells": 0.0
+   }
+  },
+  {
+   "id": "dreamless-sanctuary",
+   "title": "Dreamless Sanctuary",
+   "category": "deep_sleep",
+   "description": "A calm, quiet space of low tones and slow wind.",
+   "band": "delta",
+   "durationSec": 5400,
+   "premium": true,
+   "art": [
+    "#120E2B",
+    "#C28A2F"
+   ],
+   "recipe": {
+    "mode": "binaural",
+    "carrier": 145,
+    "beat": 2.2,
+    "toneGain": 0.3,
+    "pad": {
+     "root": 69.3,
+     "chord": [
+      1,
+      1.5,
+      2,
+      3
+     ],
+     "gain": 0.28,
+     "lfo": 0.04
+    },
+    "noise": {
+     "color": "pink",
+     "gain": 0.06,
+     "cutoff": 500
+    },
+    "scapes": [
+     {
+      "id": "wind",
+      "gain": 0.16
+     }
+    ],
+    "bells": 0.0
+   }
+  },
+  {
+   "id": "nocturnal-healing",
+   "title": "Nocturnal Healing",
+   "category": "deep_sleep",
+   "description": "Gentle night ambience with warm pads for evening wind-down.",
+   "band": "delta",
+   "durationSec": 3600,
+   "premium": true,
+   "art": [
+    "#0F1A33",
+    "#E9A93F"
+   ],
+   "recipe": {
+    "mode": "binaural",
+    "carrier": 165,
+    "beat": 2.8,
+    "toneGain": 0.3,
+    "pad": {
+     "root": 98.0,
+     "chord": [
+      1,
+      1.25,
+      1.5,
+      2
+     ],
+     "gain": 0.26,
+     "lfo": 0.04
+    },
+    "noise": {
+     "color": "pink",
+     "gain": 0.07,
+     "cutoff": 650
+    },
+    "scapes": [
+     {
+      "id": "owl",
+      "gain": 0.1
+     },
+     {
+      "id": "crickets",
+      "gain": 0.12
+     }
+    ],
+    "bells": 0.0
+   }
+  },
+  {
+   "id": "ocean-floor",
+   "title": "Ocean Floor",
+   "category": "deep_sleep",
+   "description": "Deep, slow waves and a low drone, as if far beneath the surface.",
+   "band": "delta",
+   "durationSec": 5400,
+   "premium": true,
+   "art": [
+    "#06192B",
+    "#2F8FD8"
+   ],
+   "recipe": {
+    "mode": "binaural",
+    "carrier": 135,
+    "beat": 1.8,
+    "toneGain": 0.3,
+    "pad": {
+     "root": 55.0,
+     "chord": [
+      1,
+      1.333,
+      1.5,
+      2
+     ],
+     "gain": 0.26,
+     "lfo": 0.04
+    },
+    "noise": {
+     "color": "brown",
+     "gain": 0.1,
+     "cutoff": 420
+    },
+    "scapes": [
+     {
+      "id": "ocean",
+      "gain": 0.34
+     }
+    ],
+    "bells": 0.0
+   }
+  },
+  {
+   "id": "sacred-garden",
+   "title": "Sacred Garden",
+   "category": "meditation",
+   "description": "Theta experience with birdsong and a soft major pad.",
+   "band": "theta",
+   "durationSec": 1800,
+   "premium": false,
+   "art": [
+    "#10271C",
+    "#E9A93F"
+   ],
+   "recipe": {
+    "mode": "binaural",
+    "carrier": 200,
+    "beat": 6.0,
+    "toneGain": 0.3,
+    "pad": {
+     "root": 110.0,
+     "chord": [
+      1,
+      1.25,
+      1.5,
+      2
+     ],
+     "gain": 0.26,
+     "lfo": 0.04
+    },
+    "noise": {
+     "color": "pink",
+     "gain": 0.05,
+     "cutoff": 900
+    },
+    "scapes": [
+     {
+      "id": "birds",
+      "gain": 0.18
+     },
+     {
+      "id": "stream",
+      "gain": 0.14
+     }
+    ],
+    "bells": 0.0
+   }
+  },
+  {
+   "id": "inner-journey",
+   "title": "Inner Journey",
+   "category": "meditation",
+   "description": "A steady theta beat with a warm, open pad for quiet reflection.",
+   "band": "theta",
+   "durationSec": 1800,
+   "premium": false,
+   "art": [
+    "#1E1240",
+    "#8655E8"
+   ],
+   "recipe": {
+    "mode": "binaural",
+    "carrier": 190,
+    "beat": 5.5,
+    "toneGain": 0.3,
+    "pad": {
+     "root": 98.0,
+     "chord": [
+      1,
+      1.5,
+      2,
+      3
+     ],
+     "gain": 0.28,
+     "lfo": 0.04
+    },
+    "noise": {
+     "color": "pink",
+     "gain": 0.05,
+     "cutoff": 800
+    },
+    "scapes": [],
+    "bells": 0.0
+   }
+  },
+  {
+   "id": "crystal-cave",
+   "title": "Crystal Cave",
+   "category": "meditation",
+   "description": "Shimmering overtones and soft water drips in a resonant space.",
+   "band": "theta",
+   "durationSec": 1800,
+   "premium": true,
+   "art": [
+    "#0E2233",
+    "#58C7F0"
+   ],
+   "recipe": {
+    "mode": "binaural",
+    "carrier": 210,
+    "beat": 6.5,
+    "toneGain": 0.3,
+    "pad": {
+     "root": 130.8,
+     "chord": [
+      1,
+      1.5,
+      2,
+      3
+     ],
+     "gain": 0.24,
+     "lfo": 0.04
+    },
+    "noise": {
+     "color": "pink",
+     "gain": 0.04,
+     "cutoff": 1200
+    },
+    "scapes": [
+     {
+      "id": "stream",
+      "gain": 0.12
+     }
+    ],
+    "bells": 0.35
+   }
+  },
+  {
+   "id": "dreamers-path",
+   "title": "Dreamer's Path",
+   "category": "meditation",
+   "description": "Slow theta pulses under a gentle, shifting chord.",
+   "band": "theta",
+   "durationSec": 1800,
+   "premium": true,
+   "art": [
+    "#201042",
+    "#B58AF5"
+   ],
+   "recipe": {
+    "mode": "binaural",
+    "carrier": 185,
+    "beat": 5.0,
+    "toneGain": 0.3,
+    "pad": {
+     "root": 110.0,
+     "chord": [
+      1,
+      1.2,
+      1.5,
+      2
+     ],
+     "gain": 0.27,
+     "lfo": 0.04
+    },
+    "noise": {
+     "color": "pink",
+     "gain": 0.05,
+     "cutoff": 800
+    },
+    "scapes": [
+     {
+      "id": "meadow",
+      "gain": 0.12
+     }
+    ],
+    "bells": 0.0
+   }
+  },
+  {
+   "id": "temple-bells",
+   "title": "Temple Bells",
+   "category": "meditation",
+   "description": "Soft bell strikes over a calm theta bed.",
+   "band": "theta",
+   "durationSec": 1800,
+   "premium": true,
+   "art": [
+    "#2A1A08",
+    "#E9A93F"
+   ],
+   "recipe": {
+    "mode": "binaural",
+    "carrier": 200,
+    "beat": 6.0,
+    "toneGain": 0.3,
+    "pad": {
+     "root": 98.0,
+     "chord": [
+      1,
+      1.333,
+      1.5,
+      2
+     ],
+     "gain": 0.22,
+     "lfo": 0.04
+    },
+    "noise": {
+     "color": "pink",
+     "gain": 0.03,
+     "cutoff": 900
+    },
+    "scapes": [],
+    "bells": 0.8
+   }
+  },
+  {
+   "id": "creative-flow",
+   "title": "Creative Flow",
+   "category": "meditation",
+   "description": "Light theta-alpha blend with an airy pad for open-minded sessions.",
+   "band": "theta",
+   "durationSec": 1800,
+   "premium": true,
+   "art": [
+    "#2B1650",
+    "#E9A93F"
+   ],
+   "recipe": {
+    "mode": "binaural",
+    "carrier": 220,
+    "beat": 7.5,
+    "toneGain": 0.3,
+    "pad": {
+     "root": 123.5,
+     "chord": [
+      1,
+      1.25,
+      1.5,
+      2
+     ],
+     "gain": 0.25,
+     "lfo": 0.04
+    },
+    "noise": {
+     "color": "pink",
+     "gain": 0.05,
+     "cutoff": 1000
+    },
+    "scapes": [],
+    "bells": 0.0
+   }
+  },
+  {
+   "id": "hypnotic-trance",
+   "title": "Hypnotic Trance",
+   "category": "meditation",
+   "description": "Rhythmic isochronic pulses with a deep drone.",
+   "band": "theta",
+   "durationSec": 1800,
+   "premium": true,
+   "art": [
+    "#14082E",
+    "#8655E8"
+   ],
+   "recipe": {
+    "mode": "isochronic",
+    "carrier": 180,
+    "beat": 5.0,
+    "toneGain": 0.3,
+    "pad": {
+     "root": 82.4,
+     "chord": [
+      1,
+      2,
+      3
+     ],
+     "gain": 0.28,
+     "lfo": 0.04
+    },
+    "noise": {
+     "color": "brown",
+     "gain": 0.06,
+     "cutoff": 600
+    },
+    "scapes": [],
+    "bells": 0.0
+   }
+  },
+  {
+   "id": "lucid-gateway",
+   "title": "Lucid Gateway",
+   "category": "meditation",
+   "description": "Slow theta beat with a floating, airy pad.",
+   "band": "theta",
+   "durationSec": 1800,
+   "premium": true,
+   "art": [
+    "#0F1130",
+    "#647CFF"
+   ],
+   "recipe": {
+    "mode": "binaural",
+    "carrier": 175,
+    "beat": 4.5,
+    "toneGain": 0.3,
+    "pad": {
+     "root": 110.0,
+     "chord": [
+      1,
+      1.5,
+      2,
+      3
+     ],
+     "gain": 0.26,
+     "lfo": 0.04
+    },
+    "noise": {
+     "color": "pink",
+     "gain": 0.04,
+     "cutoff": 900
+    },
+    "scapes": [
+     {
+      "id": "space",
+      "gain": 0.14
+     }
+    ],
+    "bells": 0.0
+   }
+  },
+  {
+   "id": "shamanic-journey",
+   "title": "Shamanic Journey",
+   "category": "meditation",
+   "description": "Steady, drum-like isochronic pulses with forest ambience.",
+   "band": "theta",
+   "durationSec": 1800,
+   "premium": true,
+   "art": [
+    "#1F1408",
+    "#C97A2A"
+   ],
+   "recipe": {
+    "mode": "isochronic",
+    "carrier": 170,
+    "beat": 4.5,
+    "toneGain": 0.3,
+    "pad": {
+     "root": 73.4,
+     "chord": [
+      1,
+      2,
+      3
+     ],
+     "gain": 0.24,
+     "lfo": 0.04
+    },
+    "noise": {
+     "color": "brown",
+     "gain": 0.07,
+     "cutoff": 500
+    },
+    "scapes": [
+     {
+      "id": "forest",
+      "gain": 0.22
+     }
+    ],
+    "bells": 0.0
+   }
+  },
+  {
+   "id": "theta-experience",
+   "title": "Theta Experience",
+   "category": "meditation",
+   "description": "A clean theta binaural beat with minimal accompaniment.",
+   "band": "theta",
+   "durationSec": 1800,
+   "premium": true,
+   "art": [
+    "#190E36",
+    "#8655E8"
+   ],
+   "recipe": {
+    "mode": "binaural",
+    "carrier": 200,
+    "beat": 6.0,
+    "toneGain": 0.3,
+    "pad": {
+     "root": 98.0,
+     "chord": [
+      1,
+      1.333,
+      1.5,
+      2
+     ],
+     "gain": 0.18,
+     "lfo": 0.04
+    },
+    "noise": {
+     "color": "pink",
+     "gain": 0.03,
+     "cutoff": 800
+    },
+    "scapes": [],
+    "bells": 0.0
+   }
+  },
+  {
+   "id": "deep-work",
+   "title": "Deep Work",
+   "category": "focus",
+   "description": "Steady beta beat with a quiet pad for long working sessions.",
+   "band": "beta",
+   "durationSec": 3600,
+   "premium": false,
+   "art": [
+    "#0B1424",
+    "#E9A93F"
+   ],
+   "recipe": {
+    "mode": "binaural",
+    "carrier": 250,
+    "beat": 16.0,
+    "toneGain": 0.3,
+    "pad": {
+     "root": 130.8,
+     "chord": [
+      1,
+      1.333,
+      1.5,
+      2
+     ],
+     "gain": 0.18,
+     "lfo": 0.04
+    },
+    "noise": {
+     "color": "pink",
+     "gain": 0.06,
+     "cutoff": 1400
+    },
+    "scapes": [],
+    "bells": 0.0
+   }
+  },
+  {
+   "id": "concentration-flow",
+   "title": "Concentration Flow",
+   "category": "focus",
+   "description": "Alpha-to-beta range tone with soft pink noise.",
+   "band": "alpha",
+   "durationSec": 2700,
+   "premium": false,
+   "art": [
+    "#0D1B30",
+    "#647CFF"
+   ],
+   "recipe": {
+    "mode": "binaural",
+    "carrier": 240,
+    "beat": 12.0,
+    "toneGain": 0.3,
+    "pad": {
+     "root": 146.8,
+     "chord": [
+      1,
+      1.5,
+      2,
+      3
+     ],
+     "gain": 0.16,
+     "lfo": 0.04
+    },
+    "noise": {
+     "color": "pink",
+     "gain": 0.1,
+     "cutoff": 1600
+    },
+    "scapes": [],
+    "bells": 0.0
+   }
+  },
+  {
+   "id": "study-session",
+   "title": "Study Session",
+   "category": "focus",
+   "description": "Gentle alpha beat and light rain to keep a steady rhythm.",
+   "band": "alpha",
+   "durationSec": 3600,
+   "premium": true,
+   "art": [
+    "#14122E",
+    "#E9A93F"
+   ],
+   "recipe": {
+    "mode": "binaural",
+    "carrier": 230,
+    "beat": 10.0,
+    "toneGain": 0.3,
+    "pad": {
+     "root": 130.8,
+     "chord": [
+      1,
+      1.25,
+      1.5,
+      2
+     ],
+     "gain": 0.15,
+     "lfo": 0.04
+    },
+    "noise": {
+     "color": "pink",
+     "gain": 0.07,
+     "cutoff": 1300
+    },
+    "scapes": [
+     {
+      "id": "rain",
+      "gain": 0.18
+     }
+    ],
+    "bells": 0.0
+   }
+  },
+  {
+   "id": "coding-focus",
+   "title": "Coding Focus",
+   "category": "focus",
+   "description": "Low-distraction beta tone with brown noise for programming sessions.",
+   "band": "beta",
+   "durationSec": 5400,
+   "premium": true,
+   "art": [
+    "#071326",
+    "#58C7F0"
+   ],
+   "recipe": {
+    "mode": "binaural",
+    "carrier": 250,
+    "beat": 15.0,
+    "toneGain": 0.3,
+    "pad": {
+     "root": 110.0,
+     "chord": [
+      1,
+      1.333,
+      1.5,
+      2
+     ],
+     "gain": 0.12,
+     "lfo": 0.04
+    },
+    "noise": {
+     "color": "brown",
+     "gain": 0.14,
+     "cutoff": 1000
+    },
+    "scapes": [],
+    "bells": 0.0
+   }
+  },
+  {
+   "id": "productivity",
+   "title": "Productivity",
+   "category": "focus",
+   "description": "Energising beta beat with a bright, light pad.",
+   "band": "beta",
+   "durationSec": 2700,
+   "premium": true,
+   "art": [
+    "#1A1206",
+    "#F2C55C"
+   ],
+   "recipe": {
+    "mode": "binaural",
+    "carrier": 260,
+    "beat": 18.0,
+    "toneGain": 0.3,
+    "pad": {
+     "root": 164.8,
+     "chord": [
+      1,
+      1.25,
+      1.5,
+      2
+     ],
+     "gain": 0.16,
+     "lfo": 0.04
+    },
+    "noise": {
+     "color": "pink",
+     "gain": 0.06,
+     "cutoff": 1800
+    },
+    "scapes": [],
+    "bells": 0.0
+   }
+  },
+  {
+   "id": "reading-mode",
+   "title": "Reading Mode",
+   "category": "focus",
+   "description": "Calm alpha beat and soft ambience for reading.",
+   "band": "alpha",
+   "durationSec": 3600,
+   "premium": true,
+   "art": [
+    "#141026",
+    "#B58AF5"
+   ],
+   "recipe": {
+    "mode": "binaural",
+    "carrier": 220,
+    "beat": 9.0,
+    "toneGain": 0.3,
+    "pad": {
+     "root": 123.5,
+     "chord": [
+      1,
+      1.25,
+      1.5,
+      2
+     ],
+     "gain": 0.18,
+     "lfo": 0.04
+    },
+    "noise": {
+     "color": "pink",
+     "gain": 0.06,
+     "cutoff": 1200
+    },
+    "scapes": [
+     {
+      "id": "wind",
+      "gain": 0.1
+     }
+    ],
+    "bells": 0.0
+   }
+  },
+  {
+   "id": "calm-mind",
+   "title": "Calm Mind",
+   "category": "relaxation",
+   "description": "Soft alpha beat and an easy, warm pad.",
+   "band": "alpha",
+   "durationSec": 1800,
+   "premium": false,
+   "art": [
+    "#142238",
+    "#E9A93F"
+   ],
+   "recipe": {
+    "mode": "binaural",
+    "carrier": 210,
+    "beat": 9.5,
+    "toneGain": 0.3,
+    "pad": {
+     "root": 110.0,
+     "chord": [
+      1,
+      1.25,
+      1.5,
+      2
+     ],
+     "gain": 0.26,
+     "lfo": 0.04
+    },
+    "noise": {
+     "color": "pink",
+     "gain": 0.05,
+     "cutoff": 900
+    },
+    "scapes": [],
+    "bells": 0.0
+   }
+  },
+  {
+   "id": "peaceful-atmosphere",
+   "title": "Peaceful Atmosphere",
+   "category": "relaxation",
+   "description": "Open chord, light breeze and gentle alpha tones.",
+   "band": "alpha",
+   "durationSec": 1800,
+   "premium": true,
+   "art": [
+    "#122A2A",
+    "#E9A93F"
+   ],
+   "recipe": {
+    "mode": "binaural",
+    "carrier": 215,
+    "beat": 10.0,
+    "toneGain": 0.3,
+    "pad": {
+     "root": 98.0,
+     "chord": [
+      1,
+      1.5,
+      2,
+      3
+     ],
+     "gain": 0.26,
+     "lfo": 0.04
+    },
+    "noise": {
+     "color": "pink",
+     "gain": 0.05,
+     "cutoff": 900
+    },
+    "scapes": [
+     {
+      "id": "meadow",
+      "gain": 0.14
+     },
+     {
+      "id": "wind",
+      "gain": 0.08
+     }
+    ],
+    "bells": 0.0
+   }
+  },
+  {
+   "id": "gentle-waves",
+   "title": "Gentle Waves",
+   "category": "relaxation",
+   "description": "Slow ocean waves with a relaxed alpha-theta beat.",
+   "band": "alpha",
+   "durationSec": 1800,
+   "premium": false,
+   "art": [
+    "#0A2238",
+    "#58C7F0"
+   ],
+   "recipe": {
+    "mode": "binaural",
+    "carrier": 205,
+    "beat": 8.5,
+    "toneGain": 0.3,
+    "pad": {
+     "root": 98.0,
+     "chord": [
+      1,
+      1.333,
+      1.5,
+      2
+     ],
+     "gain": 0.2,
+     "lfo": 0.04
+    },
+    "noise": {
+     "color": "pink",
+     "gain": 0.05,
+     "cutoff": 800
+    },
+    "scapes": [
+     {
+      "id": "ocean",
+      "gain": 0.36
+     }
+    ],
+    "bells": 0.0
+   }
+  },
+  {
+   "id": "evening-relaxation",
+   "title": "Evening Relaxation",
+   "category": "relaxation",
+   "description": "Warm pad and distant crickets for the end of the day.",
+   "band": "alpha",
+   "durationSec": 1800,
+   "premium": true,
+   "art": [
+    "#241228",
+    "#E9A93F"
+   ],
+   "recipe": {
+    "mode": "binaural",
+    "carrier": 200,
+    "beat": 8.5,
+    "toneGain": 0.3,
+    "pad": {
+     "root": 87.3,
+     "chord": [
+      1,
+      1.25,
+      1.5,
+      2
+     ],
+     "gain": 0.26,
+     "lfo": 0.04
+    },
+    "noise": {
+     "color": "pink",
+     "gain": 0.05,
+     "cutoff": 800
+    },
+    "scapes": [
+     {
+      "id": "crickets",
+      "gain": 0.14
+     }
+    ],
+    "bells": 0.0
+   }
+  }
+ ],
+ "soundscapes": [
+  {
+   "id": "forest",
+   "title": "Forest",
+   "group": "nature",
+   "description": "Light wind through leaves with distant birds.",
+   "premium": false,
+   "art": [
+    "#0E2A1A",
+    "#6FCF97"
+   ],
+   "recipe": {
+    "kind": "forest",
+    "intensity": 0.6,
+    "tone": 0.5
+   }
+  },
+  {
+   "id": "night-crickets",
+   "title": "Night Crickets",
+   "group": "nature",
+   "description": "Rhythmic crickets on a quiet night.",
+   "premium": true,
+   "art": [
+    "#0A1A2A",
+    "#9BE564"
+   ],
+   "recipe": {
+    "kind": "crickets",
+    "intensity": 0.6,
+    "tone": 0.5
+   }
+  },
+  {
+   "id": "birdsong",
+   "title": "Birdsong",
+   "group": "nature",
+   "description": "Morning birds in a calm valley.",
+   "premium": true,
+   "art": [
+    "#1A2A12",
+    "#F2C55C"
+   ],
+   "recipe": {
+    "kind": "birds",
+    "intensity": 0.6,
+    "tone": 0.5
+   }
+  },
+  {
+   "id": "summer-meadow",
+   "title": "Summer Meadow",
+   "group": "nature",
+   "description": "Warm breeze, insects and soft birds.",
+   "premium": true,
+   "art": [
+    "#2A2A10",
+    "#F2C55C"
+   ],
+   "recipe": {
+    "kind": "meadow",
+    "intensity": 0.6,
+    "tone": 0.5
+   }
+  },
+  {
+   "id": "night-owl",
+   "title": "Night Owl",
+   "group": "nature",
+   "description": "Soft owl calls and night air.",
+   "premium": true,
+   "art": [
+    "#0A1020",
+    "#B58AF5"
+   ],
+   "recipe": {
+    "kind": "owl",
+    "intensity": 0.6,
+    "tone": 0.5
+   }
+  },
+  {
+   "id": "country-farm",
+   "title": "Country Farm",
+   "group": "nature",
+   "description": "Distant farm ambience with wind and birds.",
+   "premium": true,
+   "art": [
+    "#2A1E0E",
+    "#E9A93F"
+   ],
+   "recipe": {
+    "kind": "farm",
+    "intensity": 0.6,
+    "tone": 0.5
+   }
+  },
+  {
+   "id": "marshland-crickets",
+   "title": "Marshland Crickets",
+   "group": "nature",
+   "description": "Dense crickets and frogs by the water.",
+   "premium": true,
+   "art": [
+    "#0C2418",
+    "#7BD389"
+   ],
+   "recipe": {
+    "kind": "marsh",
+    "intensity": 0.6,
+    "tone": 0.5
+   }
+  },
+  {
+   "id": "wind-in-trees",
+   "title": "Wind in Trees",
+   "group": "nature",
+   "description": "Wind moving through tall trees.",
+   "premium": true,
+   "art": [
+    "#10261C",
+    "#8FD3B0"
+   ],
+   "recipe": {
+    "kind": "trees",
+    "intensity": 0.6,
+    "tone": 0.5
+   }
+  },
+  {
+   "id": "ocean-waves",
+   "title": "Ocean Waves",
+   "group": "water",
+   "description": "Slow rolling waves on a shore.",
+   "premium": false,
+   "art": [
+    "#08243A",
+    "#58C7F0"
+   ],
+   "recipe": {
+    "kind": "ocean",
+    "intensity": 0.6,
+    "tone": 0.5
+   }
+  },
+  {
+   "id": "rain",
+   "title": "Rain",
+   "group": "water",
+   "description": "Steady, soft rainfall.",
+   "premium": false,
+   "art": [
+    "#0F1E30",
+    "#8FB8E8"
+   ],
+   "recipe": {
+    "kind": "rain",
+    "intensity": 0.6,
+    "tone": 0.5
+   }
+  },
+  {
+   "id": "river",
+   "title": "River",
+   "group": "water",
+   "description": "A flowing river with gentle turbulence.",
+   "premium": true,
+   "art": [
+    "#0C2A33",
+    "#58C7F0"
+   ],
+   "recipe": {
+    "kind": "river",
+    "intensity": 0.6,
+    "tone": 0.5
+   }
+  },
+  {
+   "id": "waterfall",
+   "title": "Waterfall",
+   "group": "water",
+   "description": "A distant waterfall with deep rumble.",
+   "premium": true,
+   "art": [
+    "#0A2A3A",
+    "#9ADCF5"
+   ],
+   "recipe": {
+    "kind": "waterfall",
+    "intensity": 0.6,
+    "tone": 0.5
+   }
+  },
+  {
+   "id": "gentle-stream",
+   "title": "Gentle Stream",
+   "group": "water",
+   "description": "A small stream with light bubbling.",
+   "premium": true,
+   "art": [
+    "#0E2A2A",
+    "#7FD6C4"
+   ],
+   "recipe": {
+    "kind": "stream",
+    "intensity": 0.6,
+    "tone": 0.5
+   }
+  },
+  {
+   "id": "space-atmosphere",
+   "title": "Space Atmosphere",
+   "group": "ambient",
+   "description": "Slow, wide space ambience.",
+   "premium": true,
+   "art": [
+    "#06060F",
+    "#8655E8"
+   ],
+   "recipe": {
+    "kind": "space",
+    "intensity": 0.6,
+    "tone": 0.5
+   }
+  },
+  {
+   "id": "cosmic-drone",
+   "title": "Cosmic Drone",
+   "group": "ambient",
+   "description": "Deep drone with slowly evolving overtones.",
+   "premium": true,
+   "art": [
+    "#0A0716",
+    "#C28A2F"
+   ],
+   "recipe": {
+    "kind": "drone",
+    "intensity": 0.6,
+    "tone": 0.5
+   }
+  },
+  {
+   "id": "soft-wind",
+   "title": "Soft Wind",
+   "group": "ambient",
+   "description": "A soft, steady breeze.",
+   "premium": false,
+   "art": [
+    "#14202E",
+    "#B8C7E0"
+   ],
+   "recipe": {
+    "kind": "wind",
+    "intensity": 0.6,
+    "tone": 0.5
+   }
+  },
+  {
+   "id": "atmospheric-noise",
+   "title": "Atmospheric Noise",
+   "group": "ambient",
+   "description": "Smooth pink noise for masking distractions.",
+   "premium": true,
+   "art": [
+    "#10121C",
+    "#969AA5"
+   ],
+   "recipe": {
+    "kind": "noise",
+    "intensity": 0.6,
+    "tone": 0.5
+   }
+  }
+ ]
+}

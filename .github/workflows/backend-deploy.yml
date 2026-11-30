@@ -1,0 +1,93 @@
+name: Backend & admin panel CI/CD
+
+# main  -> production environment, develop -> development environment.
+# Render deploys automatically from GitHub (render.yaml); this workflow tests first, runs DB migrations, pings the deploy hook
+# and checks /health. Netlify deploys the admin panel from GitHub on its own; the admin-panel job only validates the build.
+on:
+  push:
+    branches: [main, develop]
+    paths: ["backend/**", "supabase/**", "admin-panel/**", "shared/**", "render.yaml", ".github/workflows/backend-deploy.yml"]
+  pull_request:
+    paths: ["backend/**", "supabase/**", "admin-panel/**", "shared/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Backend tests
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: backend/package-lock.json
+      - run: npm ci
+      - run: npm test
+      - name: Check seed migration is up to date
+        run: |
+          node scripts/gen-seed.mjs
+          git diff --exit-code ../supabase/migrations/
+
+  admin-panel:
+    name: Admin panel build check
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: admin-panel
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Build (writes public/config.js)
+        run: API_BASE_URL=https://example.invalid node build.mjs
+      - name: Syntax-check JavaScript modules
+        run: for f in $(find public/js -name '*.js'); do node --check "$f"; done
+
+  deploy:
+    name: Deploy (${{ github.ref_name == 'main' && 'production' || 'development' }})
+    needs: [test, admin-panel]
+    if: github.event_name != 'pull_request' && (github.ref_name == 'main' || github.ref_name == 'develop')
+    runs-on: ubuntu-latest
+    environment: ${{ github.ref_name == 'main' && 'production' || 'development' }}
+    env:
+      DATABASE_URL: ${{ secrets.DATABASE_URL }}
+      RENDER_DEPLOY_HOOK_URL: ${{ secrets.RENDER_DEPLOY_HOOK_URL }}
+      API_URL: ${{ vars.API_URL }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: backend/package-lock.json
+      - name: Install backend dependencies
+        working-directory: backend
+        run: npm ci --omit=dev
+
+      - name: Apply database migrations
+        working-directory: backend
+        run: |
+          if [ -z "$DATABASE_URL" ]; then echo "::notice::DATABASE_URL secret not set for this environment - skipping migrations."; exit 0; fi
+          npm run migrate
+
+      - name: Trigger Render deploy
+        run: |
+          if [ -z "$RENDER_DEPLOY_HOOK_URL" ]; then echo "::notice::RENDER_DEPLOY_HOOK_URL not set - Render auto-deploy from GitHub is used instead."; exit 0; fi
+          curl -fsS -X POST "$RENDER_DEPLOY_HOOK_URL" > /dev/null && echo "Deploy hook triggered"
+
+      - name: Health check
+        run: |
+          if [ -z "$API_URL" ]; then echo "::notice::API_URL variable not set - skipping health check."; exit 0; fi
+          for i in $(seq 1 30); do
+            if curl -fsS "$API_URL/health" | tee /tmp/health.json; then echo; echo "Healthy"; exit 0; fi
+            echo "Waiting for service ($i/30)..."; sleep 20
+          done
+          echo "::error::Health check failed for $API_URL/health"; exit 1

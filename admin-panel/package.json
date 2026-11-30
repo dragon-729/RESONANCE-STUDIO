@@ -1,0 +1,11 @@
+{
+  "name": "resonance-studio-admin-panel",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Resonance Studio admin panel – static site, no runtime dependencies. Developer: Yogesh",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "node serve.mjs"
+  }
+}

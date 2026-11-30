@@ -1,0 +1,42 @@
+# Resonance Studio admin panel – Netlify configuration.
+# Set API_BASE_URL in Netlify > Site configuration > Environment variables (scoped per context if you like),
+# or use the context values below. Developer: Yogesh
+[build]
+  base = "admin-panel"
+  command = "node build.mjs"
+  publish = "public"
+
+# Production (the main branch) talks to the production API.
+[context.production.environment]
+  API_BASE_URL = "https://resonance-api-prod.onrender.com"
+
+# Deploy previews and branch deploys (e.g. develop) talk to the development API.
+[context.deploy-preview.environment]
+  API_BASE_URL = "https://resonance-api-dev.onrender.com"
+[context.branch-deploy.environment]
+  API_BASE_URL = "https://resonance-api-dev.onrender.com"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "no-referrer"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+    Strict-Transport-Security = "max-age=63072000; includeSubDomains; preload"
+    Content-Security-Policy = "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: https:; connect-src 'self' https:; frame-ancestors 'none'; base-uri 'none'; form-action 'self'"
+    X-Robots-Tag = "noindex, nofollow"
+
+[[headers]]
+  for = "/js/*"
+  [headers.values]
+    Cache-Control = "public, max-age=300"
+[[headers]]
+  for = "/config.js"
+  [headers.values]
+    Cache-Control = "no-store"

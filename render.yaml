@@ -1,0 +1,57 @@
+# Render blueprint – Resonance Studio API (developer: Yogesh)
+# Render > New > Blueprint > pick this repo. Secrets marked `sync: false` are asked for once in the dashboard.
+# main -> production service, develop -> development service.
+services:
+  - type: web
+    name: resonance-api-prod
+    runtime: node
+    plan: free
+    region: singapore
+    branch: main
+    rootDir: backend
+    buildCommand: npm ci --omit=dev
+    startCommand: npm start
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - { key: NODE_ENV, value: production }
+      - { key: APP_ENV, value: production }
+      - { key: NODE_VERSION, value: "22" }
+      - { key: SUPABASE_URL, sync: false }
+      - { key: SUPABASE_ANON_KEY, sync: false }
+      - { key: SUPABASE_SERVICE_ROLE_KEY, sync: false }
+      - { key: DATABASE_URL, sync: false }
+      - { key: RAZORPAY_KEY_ID, sync: false }
+      - { key: RAZORPAY_KEY_SECRET, sync: false }
+      - { key: RAZORPAY_WEBHOOK_SECRET, sync: false }
+      - { key: KEY_PEPPER, generateValue: true }
+      - { key: ADMIN_EMAILS, sync: false }
+      - { key: CORS_ORIGINS, sync: false }
+      - { key: SENTRY_DSN, sync: false }
+
+  - type: web
+    name: resonance-api-dev
+    runtime: node
+    plan: free
+    region: singapore
+    branch: develop
+    rootDir: backend
+    buildCommand: npm ci --omit=dev
+    startCommand: npm start
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - { key: NODE_ENV, value: production }   # Node production mode; APP_ENV marks the logical environment
+      - { key: APP_ENV, value: development }
+      - { key: NODE_VERSION, value: "22" }
+      - { key: SUPABASE_URL, sync: false }
+      - { key: SUPABASE_ANON_KEY, sync: false }
+      - { key: SUPABASE_SERVICE_ROLE_KEY, sync: false }
+      - { key: DATABASE_URL, sync: false }
+      - { key: RAZORPAY_KEY_ID, sync: false }       # use rzp_test_ keys here
+      - { key: RAZORPAY_KEY_SECRET, sync: false }
+      - { key: RAZORPAY_WEBHOOK_SECRET, sync: false }
+      - { key: KEY_PEPPER, generateValue: true }
+      - { key: ADMIN_EMAILS, sync: false }
+      - { key: CORS_ORIGINS, sync: false }
+      - { key: SENTRY_DSN, sync: false }

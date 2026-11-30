@@ -1,0 +1,32 @@
+{
+  "name": "resonance-studio-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Resonance Studio secure backend API (Express + Supabase Postgres + Razorpay). Developer: Yogesh",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "migrate": "node src/migrate.js",
+    "seed": "node scripts/seed.mjs",
+    "gen-seed": "node scripts/gen-seed.mjs",
+    "dev:sandbox": "node sandbox/server.js",
+    "test": "node --test --test-concurrency=1 \"test/*.test.js\""
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.0.0",
+    "pg": "^8.13.1",
+    "razorpay": "^2.9.5",
+    "zod": "^3.24.1"
+  },
+  "optionalDependencies": {
+    "@sentry/node": "^8.47.0"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.2.17"
+  }
+}
